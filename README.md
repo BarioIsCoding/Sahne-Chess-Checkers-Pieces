@@ -4,7 +4,8 @@ Sahne, a free chess & checkers piece set inspired by sadsnake1's Staunty and Tat
 
 Designed for chess and checkers UIs and interfaces, Sahne brings together soft
 curves, cream-white and charcoal-black finishes, clear outlines, and restrained
-shading. Both games share one collection and one [MIT License](LICENSE).
+shading. Both games share one collection under the
+[MIT No Attribution license (MIT-0)](LICENSE).
 
 ## Chess
 
@@ -105,7 +106,7 @@ when resizing the board for desktop or mobile interfaces.
 
 ```text
 README.md           Shared documentation for both games
-LICENSE             MIT license for the Sahne collection
+LICENSE             MIT-0 license for the Sahne collection
 chess/              12 chess SVGs and board/set previews
 checkers/           4 checkers SVGs, PNG versions, and board/set previews
 tools/              Reproducible chess preview renderer
@@ -129,8 +130,6 @@ sculpted style is intended for game boards, analysis tools, game viewers, and
 other chess and checkers interfaces.
 
 The Sahne chess and checkers piece assets, documentation, and previews in this
-collection are released under the [MIT License](LICENSE). You may use, modify,
-and redistribute them in personal or commercial interfaces, subject to the
-license's copyright and permission notice requirements. This license covers
-the Sahne collection and does not change the surrounding Mintide application's
-license.
+collection are released under the [MIT No Attribution license (MIT-0)](LICENSE).
+This license covers the Sahne collection and does not change the surrounding
+Mintide application's license.
