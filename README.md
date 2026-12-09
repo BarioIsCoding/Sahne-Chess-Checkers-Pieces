@@ -7,6 +7,10 @@ curves, cream-white and charcoal-black finishes, clear outlines, and restrained
 shading. Both games share one collection under the
 [MIT No Attribution license (MIT-0)](LICENSE).
 
+## Advertisement
+
+[Watch the 4K advertisement](media/Sahne-4K-Advertisement.mp4) (10 seconds, 3840 × 2160, 24 fps).
+
 ## Chess
 
 ![Sahne chess starting position on the Mintide's pink board](chess/previews/board.png?v=20261114)
@@ -109,6 +113,7 @@ README.md           Shared documentation for both games
 LICENSE             MIT-0 license for the Sahne collection
 chess/              12 chess SVGs and board/set previews
 checkers/           4 checkers SVGs, PNG versions, and board/set previews
+media/              4K advertisement video
 tools/              Reproducible chess preview renderer
 ```
 
