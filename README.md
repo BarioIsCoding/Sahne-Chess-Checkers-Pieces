@@ -9,7 +9,13 @@ shading. Both games share one collection under the
 
 ## Advertisement
 
-[Watch the 4K advertisement](media/Sahne-4K-Advertisement.mp4) (10 seconds, 3840 × 2160, 24 fps).
+<p align="center">
+  <a href="media/Sahne-4K-Advertisement.mp4">
+    <img alt="Sahne advertisement: a white knight and king beside a glass-and-purple chess set, with the title Sahne, a quieter kind of move." src="media/Sahne-Advertisement-preview.gif" width="640">
+  </a>
+</p>
+
+<p align="center"><a href="media/Sahne-4K-Advertisement.mp4">Watch the full 4K advertisement</a> (10 seconds, 3840 × 2160, 24 fps, with sound)</p>
 
 ## Chess
 
@@ -113,7 +119,7 @@ README.md           Shared documentation for both games
 LICENSE             MIT-0 license for the Sahne collection
 chess/              12 chess SVGs and board/set previews
 checkers/           4 checkers SVGs, PNG versions, and board/set previews
-media/              4K advertisement video
+media/              4K advertisement video and its animated preview
 tools/              Reproducible chess preview renderer
 ```
 
