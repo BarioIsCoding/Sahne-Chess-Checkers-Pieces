@@ -10,12 +10,12 @@ shading. Both games share one collection under the
 ## Advertisement
 
 <p align="center">
-  <a href="media/Sahne-4K-Advertisement.mp4">
+  <a href="https://raw.githubusercontent.com/BarioIsCoding/Sahne-Chess-Checkers-Pieces/main/media/Sahne-4K-Advertisement.mp4">
     <img alt="Sahne advertisement: a white knight and king beside a glass-and-purple chess set, with the title Sahne, a quieter kind of move." src="media/Sahne-Advertisement-preview.gif" width="640">
   </a>
 </p>
 
-<p align="center"><a href="media/Sahne-4K-Advertisement.mp4">Watch the full 4K advertisement</a> (10 seconds, 3840 × 2160, 24 fps, with sound)</p>
+<p align="center"><a href="https://raw.githubusercontent.com/BarioIsCoding/Sahne-Chess-Checkers-Pieces/main/media/Sahne-4K-Advertisement.mp4">Download the 4K trailer (48 MB, with sound)</a> (10 seconds, 3840 × 2160, 24 fps)</p>
 
 ## Chess
 
